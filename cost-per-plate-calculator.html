@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost per plate calculator: what your dinner budget buys | Yumbo</title>
+<meta name="description" content="Free calculator: enter your weekly dinner budget, number of dinners and people, and see your cost per plate and what kind of dinners fit.">
+<link rel="canonical" href="https://roseygrow.github.io/yumbo-site/cost-per-plate-calculator.html">
+<meta property="og:title" content="Cost per plate calculator">
+<meta property="og:description" content="See what your weekly dinner budget buys per plate.">
+<meta property="og:image" content="https://roseygrow.github.io/yumbo-site/yumbo.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="icon.png" alt="">
+  <a class="name" href="./">Yumbo</a>
+  <nav><a href="budget-meal-plan.html">Guide</a><a href="cost-per-plate-calculator.html">Calculator</a><a href="support.html">Support</a></nav>
+</header>
+<main>
+  <h1>Cost per plate calculator</h1>
+  <p class="lead">How far does your dinner budget go? Enter three numbers.</p>
+  <div class="card calc">
+    <label for="budget">Weekly dinner budget ($)</label>
+    <input id="budget" type="number" inputmode="decimal" min="0" step="5" value="100">
+    <label for="nights">Dinners this week</label>
+    <input id="nights" type="number" inputmode="numeric" min="1" max="7" value="5">
+    <label for="people">People eating</label>
+    <input id="people" type="number" inputmode="numeric" min="1" max="12" value="4">
+    <p class="result" id="result" aria-live="polite"></p>
+    <p id="fits"></p>
+  </div>
+  <h2>How it works</h2>
+  <p>Cost per plate = weekly dinner budget ÷ dinners ÷ people. The ranges below are rough US estimates for home cooking at a typical supermarket. Discount stores stretch the same money further.</p>
+  <div class="scroll"><table>
+    <tr><th>Per plate</th><th>What fits</th></tr>
+    <tr><td>Under $1</td><td>Very hard to feed everyone well.</td></tr>
+    <tr><td>$1 – $2</td><td>Beans, rice, eggs, lentils, pasta.</td></tr>
+    <tr><td>$2 – $4</td><td>Chicken, ground beef, fresh vegetables, cheese.</td></tr>
+    <tr><td>$4 – $6.50</td><td>Salmon, shrimp, sides.</td></tr>
+    <tr><td>Over $6.50</td><td>More than a home dinner usually needs.</td></tr>
+  </table></div>
+  <p>Want the step-by-step method? Read <a href="budget-meal-plan.html">how to make a weekly meal plan on a budget</a>.</p>
+  <div class="card cta">
+    <h2>Get dinners that fit this number</h2>
+    <p>Yumbo is a budget meal planner for iPhone. It plans the dinners and the shopping list for your budget and your store.</p>
+    <p><a class="btn" href="https://apps.apple.com/app/id6842630088">Get Yumbo on the App Store</a></p>
+  </div>
+</main>
+<footer>© 2026 roseygrow · <a href="budget-meal-plan.html">Budget meal plan guide</a> · <a href="cost-per-plate-calculator.html">Cost per plate calculator</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></footer>
+<script>
+const $ = (id) => document.getElementById(id);
+const TIERS = [
+  [1, 'Very hard to feed everyone well. Cheapest staples every night, and even then it is tight.'],
+  [2, 'Tight: cheap filling dinners like bean chili, egg fried rice, lentil soup and pasta.'],
+  [4, 'Room for chicken, ground beef, fresh vegetables and cheese.'],
+  [6.5, 'Comfortable: salmon, shrimp and a side dish fit.'],
+  [Infinity, 'More than a home dinner usually needs. You could keep some of it.'],
+];
+function update() {
+  const b = parseFloat($('budget').value), n = parseInt($('nights').value, 10), p = parseInt($('people').value, 10);
+  if (!(b > 0 && n > 0 && p > 0)) { $('result').textContent = 'Enter all three numbers'; $('fits').textContent = ''; return; }
+  const plate = b / n / p;
+  $('result').textContent = `$${plate.toFixed(2)} a plate`;
+  $('fits').textContent = TIERS.find(([max]) => plate < max)[1];
+}
+for (const id of ['budget', 'nights', 'people']) $(id).addEventListener('input', update);
+update();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Yumbo
+
+> Yumbo is a budget meal planner app for iPhone. You enter your weekly grocery budget, how many people you feed, your food rules and the store you shop at, and it plans up to seven dinners with easy recipes and one shopping list with estimated prices.
+
+- Platform: iPhone (iOS). No account needed.
+- Countries: United States, United Kingdom, Canada, Australia, Spain, Italy, France, Brazil, Germany, Netherlands, Portugal, Japan, South Korea, Taiwan, Saudi Arabia, each with its own currency and grocery stores.
+- Languages: English, German, French, Spanish, Italian, Dutch, Portuguese (Portugal and Brazil), Japanese, Korean, Chinese (Simplified and Traditional), Arabic.
+- Food rules: vegetarian, vegan, gluten-free, dairy-free, nut-free, no shellfish, halal, plus foods to avoid.
+- Price: free to try (first dinner); Yumbo Premium is a weekly or yearly subscription.
+- Prices in the app are estimates, not exact store prices. Recipes are written by AI.
+- App Store: https://apps.apple.com/app/id6842630088
+
+## Pages
+
+- [Home](https://roseygrow.github.io/yumbo-site/)
+- [How to make a weekly meal plan on a budget](https://roseygrow.github.io/yumbo-site/budget-meal-plan.html)
+- [Cost per plate calculator](https://roseygrow.github.io/yumbo-site/cost-per-plate-calculator.html)
+- [A $100 week of dinners for a family of 4](https://roseygrow.github.io/yumbo-site/sample-week-family-of-4.html)
+- [Support](https://roseygrow.github.io/yumbo-site/support.html)
