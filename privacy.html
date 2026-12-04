@@ -15,13 +15,14 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="date">Last updated: December 3, 2026</p>
+  <p class="date">Last updated: December 4, 2026</p>
 
   <div class="card">
     <h2>The short version</h2>
     <ul>
       <li>Yumbo has no accounts. We do not ask for your name, email or phone number.</li>
-      <li>The app sends your meal answers to our server so it can build your plan.</li>
+      <li>With your permission, the app sends your meal answers through our server to Anthropic's AI so it can write your plan. The app asks before the first plan, and you can turn this off in Settings.</li>
+      <li>Anonymous usage statistics can be turned off in Settings.</li>
       <li>No ads. We do not track you across other apps or websites. We do not sell data.</li>
     </ul>
   </div>
@@ -31,8 +32,8 @@
   <table>
     <tr><th>What</th><th>Why</th><th>Who receives it</th></tr>
     <tr>
-      <td>Your meal answers: how many people, weekly budget, store, diet, foods to avoid, and similar choices you make in the app</td>
-      <td>To write your dinner plan and shopping list</td>
+      <td>Your meal answers: how many people and dinners, weekly budget, country, store, food rules, foods to avoid, cooking time and app language. For a dinner swap, also the names and prices of this week's dinners</td>
+      <td>To write your dinner plan and shopping list. Sent only after you agree in the app</td>
       <td>Our server (hosted by Supabase in the United States) and Anthropic, whose AI model writes the plan</td>
     </tr>
     <tr>
@@ -51,8 +52,8 @@
       <td>Apple and RevenueCat</td>
     </tr>
     <tr>
-      <td>App usage events, such as "opened the shopping list" or "saw the subscription screen"</td>
-      <td>To see where the app is confusing and fix it</td>
+      <td>App usage events, such as "opened the shopping list", "saw the subscription screen" or "reported a recipe problem", with simple details such as the chosen country</td>
+      <td>To see where the app is confusing and fix it. You can turn this off in Settings → Share anonymous usage stats</td>
       <td>PostHog (United States). Events carry only the random install ID. No profile of you is built.</td>
     </tr>
   </table>
@@ -69,8 +70,11 @@
     <li>No advertising and no advertising identifiers. The app never asks to track you.</li>
     <li>No access to location, contacts, photos, camera or microphone.</li>
     <li>No sale of data to anyone.</li>
-    <li>Your meal answers are not used by us to train AI models.</li>
+    <li>Your meal answers are not used by us, or by Anthropic, to train AI models.</li>
   </ul>
+
+  <h2>Reporting a recipe problem</h2>
+  <p>"Report a problem" on a recipe opens an email to us with the dish name filled in. You decide whether to send it. If you do, we see your email address and use it only to answer you.</p>
 
   <h2>Companies that process data for us</h2>
   <ul>
@@ -80,12 +84,15 @@
     <li><a href="https://posthog.com/privacy">PostHog</a>: app usage statistics.</li>
     <li><a href="https://www.apple.com/legal/privacy/">Apple</a>: App Store purchases.</li>
   </ul>
+  <p>Each of these companies processes the data only to provide its service to us, under its own data protection terms, and gives it at least the same protection this policy describes. None of them may use it for advertising.</p>
 
   <h2>How long we keep it</h2>
-  <p>Server records (install ID, scrambled IP, time and type of request) are kept only as long as needed to run usage limits and prevent abuse. Usage statistics are kept in a form that is not tied to your name or contact details, because we never have them.</p>
+  <p>Server records (install ID, scrambled IP, time and type of request, and the cost of the AI call) are deleted after 90 days. Your meal answers are not stored on our server: they are used for the request and then dropped. Usage statistics are kept by PostHog for up to one year, tied only to the random install ID.</p>
 
   <h2>Your choices</h2>
   <ul>
+    <li>Turn off "Send my answers to the AI" in Settings to withdraw your permission. No new plans are made until you agree again.</li>
+    <li>Turn off "Share anonymous usage stats" in Settings to stop usage statistics.</li>
     <li>Delete the app to remove everything stored on your phone and stop all sending.</li>
     <li>Cancel a subscription in Settings → Apple Account → Subscriptions.</li>
     <li>To ask what we hold or to ask us to delete it, write to <a href="mailto:aavarija@gmail.com">aavarija@gmail.com</a>. Depending on where you live, you may have legal rights to access, correct or delete your data. We honor such requests wherever you live.</li>
